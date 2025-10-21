@@ -52,5 +52,5 @@ make clear
 ## Данные
 
 - Конфигурация лежит в файле [config.json](config.json)
-- Входные данные в [input.geojson](input.geojson)
-- Выходные данные в [output_*.geojson](.)
+- Входные данные в [input.geojson](data/input.geojson)
+- Выходные данные в [output_*.geojson](data/.)

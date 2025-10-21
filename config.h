@@ -14,8 +14,8 @@ struct Config {
     double ALPHA_HDD_DEGREES = 60.0;
     double SEGMENT_STEP = 10.0;
 
-    std::string INPUT_FILENAME = "input.geojson";
-    std::string BASE_OUTPUT_FILENAME = "output_";
+    std::string INPUT_FILENAME = "data/input.geojson";
+    std::string BASE_OUTPUT_FILENAME = "data/output_";
 
     bool loadFromFile(const std::string& filename = "config.json");
 

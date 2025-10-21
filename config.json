@@ -3,6 +3,6 @@
   "MIN_HDD": 30.0,
   "ALPHA_HDD_DEGREES": 60,
   "SEGMENT_STEP": 10.0,
-  "INPUT_FILENAME": "input.geojson",
-  "BASE_OUTPUT_FILENAME": "output_"
+  "INPUT_FILENAME": "data/input.geojson",
+  "BASE_OUTPUT_FILENAME": "data/output_"
 }
